@@ -71,7 +71,7 @@ const services = [
 
 export default function Services() {
     return (
-        <section id="services" className="bg-[#0B1F3A] py-16">
+        <section id="services" className="bg-[#0B1F3A] py-14">
             <Container>
                 <SectionHeading
                     eyebrow="How We Can Help"

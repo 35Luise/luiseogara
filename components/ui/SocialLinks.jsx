@@ -20,7 +20,7 @@ const socialLinks = [
     },
     {
         name: 'Phone',
-        href: 'tel:0114697174',
+        href: 'tel:+254114697174',
         icon: FaPhone,
     },
     {

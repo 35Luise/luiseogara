@@ -23,7 +23,7 @@ const testimonials = [
 
 export default function Testimonials() {
     return (
-        <section id="testimonials" className="bg-[#0B1F3A] py-16">
+        <section id="testimonials" className="bg-[#0B1F3A] py-14">
             <Container>
                 <SectionHeading
                     eyebrow="Client Feedback"

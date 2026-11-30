@@ -32,14 +32,14 @@ const contactDetails = [
     {
         icon: FaMapMarkerAlt,
         label: 'Location',
-        value: 'Kenya',
+        value: 'Nairobi, Kenya',
         href: null,
     },
 ];
 
 export default function Contact() {
     return (
-        <section id="contact" className="bg-[#0E2042] py-16">
+        <section id="contact" className="bg-[#0E2042] py-14">
             <Container>
                 <SectionHeading
                     eyebrow="Get in touch"

@@ -71,7 +71,7 @@ export default function PrivacyPolicy() {
                 />
             </Head>
 
-            <section className="bg-[#0B1F3A] py-16 text-[#F4F7FC] sm:py-20">
+            <section className="bg-[#0B1F3A] py-14 text-[#F4F7FC] sm:py-20">
                 <Container>
                     <div className="mx-auto max-w-4xl">
                         <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-[#4371AC]">
@@ -113,7 +113,7 @@ export default function PrivacyPolicy() {
                                 </p>
 
                                 <p className="text-[#AAB7C9]">
-                                    Location: Kenya
+                                    Location: Nairobi, Kenya
                                 </p>
                             </div>
 

@@ -4,27 +4,27 @@ import AnimatedText from '../ui/AnimatedText';
 
 const experiences = [
     {
-        role: 'IT Intern',
+        role: 'IT Support',
         company: 'Kenya Forestry Research Institute (KEFRI)',
         period: 'January 2023 - December 2023',
         responsibilities: [
-            'Provided technical support to users, addressing hardware and software issues.',
-            'Performed routine computer system maintenance, including updates and patches.',
-            'Ensured systems were configured according to organisational standards and user requirements.',
-            'Supported database management, including data entry and backups.',
-            'Assisted in implementing security measures to protect IT Infrastructure.',
-            'Maintained records of system configurations, troubleshooting logs, and user support activities.',
+            'Technical Support provision to users, addressing hardware and software issues.',
+            'Routine computer system maintenance, including updates and patches.',
+            'System configurations according to organisational standards and user requirements.',
+            'Database management, including data entry and backups.',
+            'Implementation of security measures to protect IT Infrastructure.',
+            'Record maintenance of system configurations, troubleshooting logs, and user support activities.',
         ],
     },
     {
-        role: 'IT Intern',
+        role: 'IT Support',
         company: 'Ministry of Information, Communications & The Digital Economy (MIC-DE)',
         period: 'January 2022 - December 2022',
         responsibilities: [
-            'Assisted in monitoring system performance and security.',
-            'Helped install and configure software applications and hardware devices.',
-            'Provided help desk support for computer systems.',
-            'Assisted in preparing reports on system performance, issues and improvements.'
+            'Monitoring system performance and security.',
+            'Installation and configuration of software applications and hardware devices.',
+            'Help desk support for computer systems.',
+            'Preparing reports on system performance, issues and improvements.'
         ],
     },
     {
@@ -33,16 +33,16 @@ const experiences = [
         period: 'Ongoing',
         description: 'Developing websites and practical web solutions while continuously improving my technical skills.',
         responsibilities: [
-            'Build responsive websites using modern web technologies.',
-            'Work on website improvements, maintenance, and user experience.',
-            'Explore practical solutions to real-world business needs.',
+            'Building responsive websites using modern web technologies.',
+            'Working on website improvements, maintenance, and user experience.',
+            'Exploring practical solutions to real-world business needs.',
         ],
     },
 ];
 
 export default function Experience() {
     return (
-        <section id="experience" className="bg-[#0B1F3A] py-16">
+        <section id="experience" className="bg-[#0B1F3A] py-14">
             <Container>
                 <SectionHeading eyebrow="Professional Journey" title="Experience" description="Practical IT Experience gained through internship programmes and independent projects." />
 

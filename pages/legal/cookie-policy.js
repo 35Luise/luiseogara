@@ -30,7 +30,7 @@ const sections = [
     },
     {
         title: 'Cookie Consent',
-        content: 'Where applicable law requiresconsent before non-essential cookies are used, appropriate consent should be obtained before those cookies are placed on your device. You may withdraw or change your consent where a consent mechanism is provided.',
+        content: 'Where applicable law requires consent before non-essential cookies are used, appropriate consent should be obtained before those cookies are placed on your device. You may withdraw or change your consent where a consent mechanism is provided.',
     },
     {
         title: 'Changes to This Policy',
@@ -56,7 +56,7 @@ export default function CookiePolicy() {
             </Head>
 
             <section
-                className="bg-[#0B1F3A] py-16 text-[#F4F7FC] sm:py-20"
+                className="bg-[#0B1F3A] py-14 text-[#F4F7FC] sm:py-20"
             >
                 <Container>
                     <div className="mx-auto max-w-4xl">
@@ -99,7 +99,7 @@ export default function CookiePolicy() {
                                 </p>
 
                                 <p className="text-[#AAB7C9]">
-                                    Location: Kenya
+                                    Location: Nairobi, Kenya
                                 </p>
                             </div>
 

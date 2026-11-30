@@ -6,7 +6,7 @@
  const projects = [
     {
         title: 'NexuscaleAI',
-        description: 'An AI-powered email marketing platform that writes result-driven emails, targets customers effectively, reveals competitor secrets, and schedules meetings. It also offers real-time success measurement, smart follow-up automation, insightful meeting analytics and is equipped with a community for strategy exchange and growth',
+        description: 'An AI-powered email marketing platform that creates targeted emails, automates follow-ups, tracks performance, analyzes meetings, and provides competitor insights and a community for growth.',
         image: '/assets/projects/tenx.png',
         website: 'https://nexuscale.ai',
     },
@@ -36,7 +36,7 @@
     },
     {
         title: 'Think Opal Development',
-        description: 'A website for Entrepreneurship Support Organisation that supports social enterprises and Impactful startups in East Africa that seek to make a positive impact on society and the environment while still generating sustainable profits.',
+        description: 'A website for an organisation supporting East African social enterprises and impact-driven startups to create sustainable social, environmental, and economic value.',
         image: '/assets/projects/thinkopal.png',
         website: 'https://thinkopal-development.netlify.app',
     },
@@ -68,7 +68,7 @@
 
  export default function Projects() {
     return (
-        <section id="projects" className="bg-[#0E2042] py-16">
+        <section id="projects" className="bg-[#0E2042] py-14">
             <Container>
                 <SectionHeading
                     eyebrow="Portfolio"

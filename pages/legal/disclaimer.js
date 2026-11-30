@@ -60,7 +60,7 @@ export default function Disclaimer() {
             </Head>
 
             <section
-                className="bg-[#0B1F3A] py-16 text-[#F4F7FC] sm:py-20"
+                className="bg-[#0B1F3A] py-14 text-[#F4F7FC] sm:py-20"
             >
                 <Container>
                     <div className="mx-auto max-w-4xl">
@@ -107,7 +107,7 @@ export default function Disclaimer() {
                                 </p>
 
                                 <p className="text-[#AAB7C9]">
-                                    Location: Kenya
+                                    Location: Nairobi, Kenya
                                 </p>
                             </div>
 

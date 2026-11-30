@@ -111,7 +111,7 @@ export default function Footer() {
                             <li
                                 className="text-sm text-[#AAB7C9]"
                             >
-                                Kenya
+                                Nairobi, Kenya
                             </li>
                         </ul>
                     </div>

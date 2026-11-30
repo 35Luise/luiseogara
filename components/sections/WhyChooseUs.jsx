@@ -51,7 +51,7 @@ const reasons = [
 
 export default function WhyChooseUs() {
     return (
-        <section id="why-choose-us" className="bg-[#0E2042] py-16">
+        <section id="why-choose-us" className="bg-[#0E2042] py-14">
             <Container>
                 <SectionHeading
                     eyebrow="Why Work With Us"

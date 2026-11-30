@@ -14,7 +14,7 @@ const sections = [
     },
     {
         title: 'Project Proposals and Acceptance',
-        content: 'Before work begins, the client will receive a quotation or project proposal outlining the relevant project details. A project will be considered accepted when the client confirms their agrrement in writing and satisfies any agreed initial payment requirements.',
+        content: 'Before work begins, the client will receive a quotation or project proposal outlining the relevant project details. A project will be considered accepted when the client confirms their agreement in writing and satisfies any agreed initial payment requirements.',
     },
     {
         title: 'Pricing and Payments',
@@ -26,7 +26,7 @@ const sections = [
     },
     {
         title: 'Project Timelines and Delays',
-        content: 'Estimated timelines will be communicated based on the agreed project scope. Delivery dates may be affected by delayed client feedback, missing content, changes to requirements, third-party service issues, or circumstances beyond reasonable control. Any significant changes to the expected timeline will be communincated to the client.',
+        content: 'Estimated timelines will be communicated based on the agreed project scope. Delivery dates may be affected by delayed client feedback, missing content, changes to requirements, third-party service issues, or circumstances beyond reasonable control. Any significant changes to the expected timeline will be communicated to the client.',
     },
     {
         title: 'Revisions and Changes',
@@ -58,7 +58,7 @@ const sections = [
     },
     {
         title: 'Warranty and Post-Delivery Support',
-        content: 'Any post-delivery waranty or complimentary support period must be specified in the individual project agreement. Where provided, it generally covers reproducible defects in the delivered work tha cause it to materially differ from the agreed specifications. It does not automatically cover new features, client modifications,third-party failures, or issues caused by changes outside our control.',
+        content: 'Any post-delivery waranty or complimentary support period must be specified in the individual project agreement. Where provided, it generally covers reproducible defects in the delivered work that cause it to materially differ from the agreed specifications. It does not automatically cover new features, client modifications,third-party failures, or issues caused by changes outside our control.',
     },
     {
         title: 'Cancellation and Termination',
@@ -70,7 +70,7 @@ const sections = [
     },
     {
         title: 'Limitation of Liability',
-        content: 'To the extent permitted by applicable law, liability arising from the services will be limited as provided in the individual project agreement. We are not responsible for indirect losses, business interruptions, lost profits, or failures caused by third-party providers, inaccurate cient-supplied materials, or circumstances beyond reasonable control.',
+        content: 'To the extent permitted by applicable law, liability arising from the services will be limited as provided in the individual project agreement. We are not responsible for indirect losses, business interruptions, lost profits, or failures caused by third-party providers, inaccurate client-supplied materials, or circumstances beyond reasonable control.',
     },
     {
         title: 'Dispute Resolution',
@@ -103,7 +103,7 @@ export default function SeviceAgreement() {
                 />
             </Head>
 
-            <section className="bg-[#0B1F3A] py-16 text-[#F4F7FC] sm:py-20">
+            <section className="bg-[#0B1F3A] py-14 text-[#F4F7FC] sm:py-20">
                 <Container>
                     <div className="mx-auto max-w-4xl">
                         <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-[#4371AC]">
@@ -119,7 +119,7 @@ export default function SeviceAgreement() {
                         </p>
 
                         <p className="mt-6 leading-8 text-[#AAB7C9]">
-                            This document provides general service terms. Specific project requirements, prices, deadlines, and payment arrangments must be agreed upon separately in writing.
+                            This document provides general service terms. Specific project requirements, prices, deadlines, and payment arrangements must be agreed upon separately in writing.
                         </p>
 
                         <div className="mt-10 space-y-8">
@@ -149,7 +149,7 @@ export default function SeviceAgreement() {
                                 </p>
 
                                 <p className="text-[#AAB7C9]">
-                                    Location: Kenya
+                                    Location: Nairobi, Kenya
                                 </p>
                             </div>
 
