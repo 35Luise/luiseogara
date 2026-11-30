@@ -42,9 +42,9 @@ const experiences = [
 
 export default function Experience() {
     return (
-        <section id="experience" className="bg-[#0B1F3A] py-24">
+        <section id="experience" className="bg-[#0B1F3A] py-16">
             <Container>
-                <SectionHeading eyebrow="Professional Journey" title="Experience" description="Practical IT Experience gained through internship programmes in reputable government institutions." />
+                <SectionHeading eyebrow="Professional Journey" title="Experience" description="Practical IT Experience gained through internship programmes and independent projects." />
 
                 <div className="mx-auto max-w-4xl">
                     {experiences.map((experience, index) => (

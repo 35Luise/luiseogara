@@ -5,7 +5,7 @@ import Button from '../ui/Button';
 
 export default function About() {
     return (
-        <section id="about" className="bg-[#0E2042] py-24">
+        <section id="about" className="bg-[#0E2042] py-16">
             <Container>
                 <SectionHeading eyebrow="Get to know"
                     title="About Me"

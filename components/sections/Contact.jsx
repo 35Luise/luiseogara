@@ -39,7 +39,7 @@ const contactDetails = [
 
 export default function Contact() {
     return (
-        <section id="contact" className="bg-[#0E2042] py-24">
+        <section id="contact" className="bg-[#0E2042] py-16">
             <Container>
                 <SectionHeading
                     eyebrow="Get in touch"

@@ -60,7 +60,7 @@
     },
     {
         title: 'Africa Tie Up Consultants',
-        description: 'A website for a consultancy firm providing expert services to individuals and coompanies looking to invest in Kenya.',
+        description: 'A website for a consultancy firm providing expert services to individuals and companies looking to invest in Kenya.',
         image: '/assets/projects/africatieup-consultants.png',
         website: 'https://www.africatieup-consultants.com',
     },
@@ -68,7 +68,7 @@
 
  export default function Projects() {
     return (
-        <section id="projects" className="bg-[#0E2042] py-24">
+        <section id="projects" className="bg-[#0E2042] py-16">
             <Container>
                 <SectionHeading
                     eyebrow="Portfolio"

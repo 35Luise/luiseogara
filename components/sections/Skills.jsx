@@ -58,7 +58,7 @@
 
  export default function Skills() {
     return (
-        <section id="skills" className="bg-[#0E2042] py-24">
+        <section id="skills" className="bg-[#0E2042] py-16">
             <Container>
                 <SectionHeading 
                     eyebrow="What I work with"

@@ -7,7 +7,7 @@ export default function Hero() {
     return (
         <section
             id="home"
-            className="relative flex min-h-[90vh] items-center overflow-hidden bg-[#0B1F3A] py-24"
+            className="relative flex min-h-[90vh] items-center overflow-hidden bg-[#0B1F3A] py-16"
         >
             {/* Background Decoration */}
             <div className="pointer-events-none absolute -bottom-40 -left-40 h-96 w-96 rounded-full bg-[#295287]/20 blur-[120px]" />
