@@ -12,9 +12,9 @@
     "start": "next start",
     "lint": "eslint ."
   },
-  "keywords": [],
+  "keywords": ["web-development", "full-stack-development", "responsive-design", "web-developers", "websites"],
   "author": "Luise",
-  "license": "ISC",
+  "license": "MIT",
   "dependencies": {
     "@emailjs/browser": "^5.0.3",
     "framer-motion": "^14.14.0",

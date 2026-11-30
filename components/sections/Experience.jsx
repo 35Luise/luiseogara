@@ -6,7 +6,7 @@ const experiences = [
     {
         role: 'IT Support',
         company: 'Kenya Forestry Research Institute (KEFRI)',
-        period: 'January 2023 - December 2023',
+        period: 'January 2023 - May 2024',
         responsibilities: [
             'Technical Support provision to users, addressing hardware and software issues.',
             'Routine computer system maintenance, including updates and patches.',
