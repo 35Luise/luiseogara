@@ -23,12 +23,6 @@
         website: 'https://mwambarugby.com',
     },
     {
-        title: 'Summer Tides Festival',
-        description: 'An events ticketing system showing the event\'s work and allowing users to buy tickets for events.',
-        image: '/assets/projects/summertides.png',
-        website: 'https://summertidesfestival.com',
-    },
-    {
         title: 'Pure Fruit',
         description: 'A website presenting a fruit-focused brand and its offerings.',
         image: '/assets/projects/purefruit.png',
