@@ -1,0 +1,28 @@
+:root {
+    /* Primary Color Palette */
+    --color-deep-navy: #0B1F3A;
+    --color-midnight-blue: #0E2042;
+    --color-royal-blue: #295287;
+    --color-steel-blue: #4371AC;
+
+    /* Neutral colors */
+    --color-ice-white: #F4F7FC;
+    --color-soft-grey: #AAB7C9;
+    --color-white: #FFFFFF;
+
+    /* Backgrounds */
+    --background-primary: #0B1F3A;
+    --background-secondary: #0E2042;
+    --background-light: #F4F7FC;
+
+    /* Typography */
+    --font-primary: Arial, Helvetica, sans-serif;
+
+    /* Layout */
+    --container-width: 1200px;
+    --section-spacing: 100px;
+
+    /* Effects */
+    --transition-standard: 0.3s ease;
+    --border-radius: 12px;
+}
