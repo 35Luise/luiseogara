@@ -135,7 +135,7 @@ export default function SeviceAgreement() {
                                 </div>
                             ))}
 
-                            <div classNmae="rounded-xl border border-[#4371AC]/30 bg-[#0E2042] p-6">
+                            <div className="rounded-xl border border-[#4371AC]/30 bg-[#0E2042] p-6">
                                 <p className="mb-2 font-semibold text-white">
                                     Contact Details
                                 </p>
