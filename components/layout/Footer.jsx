@@ -157,12 +157,14 @@ export default function Footer() {
                             </li>
 
                             <li>
+                                {/*
                                 <Link
                                     href="/legal/service-agreement"
                                     className="text-sm text-[#AAB7C9] transition-colors hover:text-white"
                                 >
                                     Service Agreement
                                 </Link>
+                                */}
                             </li>
                         </ul>
                     </div>

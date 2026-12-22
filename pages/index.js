@@ -32,7 +32,7 @@ export default function Home() {
                 <Hero />
                 <About />
                 <Experience />
-                <Skills />
+                {/* <Skills /> */}
                 <Services />
                 <WhyChooseUs/>
                 <Projects />

@@ -6,7 +6,6 @@ const navigation = [
     { name: 'Home', href: '#home' },
     { name: 'About', href: '#about' },
     { name: 'Experience', href: '#experience' },
-    { name: 'Skills', href: '#skills' },
     { name: 'Services', href: '#services' },
     { name: 'Why Choose Us', href: '#why-choose-us' },
     { name: 'Projects', href: '#projects' },
@@ -61,7 +60,7 @@ export default function Navbar() {
 
                 {/* Mobile Navigation */}
                 <div
-                    className={`${isOpen ? 'block' : 'hidden'} absolute left-0 top-full w-full border-t border-white/10 bg-[#0B1F3A] px-6 shadow-xl lg:hidden`}
+                    className={`${isOpen ? 'block' : 'hidden'} absolute left-0 top-full w-full border-t border-white/10 bg-[#0B1F3A] px-6 py-6 shadow-xl lg:hidden`}
                 >
                     <ul className="flex flex-col gap-5">
                         {navigation.map((item) => (

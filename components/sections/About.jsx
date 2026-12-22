@@ -21,24 +21,19 @@ export default function About() {
                             {/* Decorative Rings */}
                             <div className="absolute h-72 w-72 rounded-full ml-2 border border-[#4371AC]" />
 
-                            {/* Monogram Card */}
-                            <div className="relative z-10 flex h-48 w-48 flex-col ml-2 items-center justify-center rounded-3xl border border-white/10 bg-white/5 shadow-2xl backdrop-blur-xl">
-                                <span className="text-8xl font-bold tracking-tight text-white">
-                                    LO<span className="text-[#4371AC]">.</span>
-                                </span>
+                            
+                                
 
-                                <div className="mt-4 h-1 w-16 rounded-full bg-[#4371AC]" />
+                                
 
-                                <p className="mt-4 text-xs uppercase tracking-[0.3em] text-[#AAB7C9]">
-                                  Web Developer
-                                </p>
-                            </div>
+                                
 
                             {/* Floating Accent */}
                             <div className="absolute right-8 top-10 h-3 w-3 rounded-full bg-[#4371AC] shadow-[0_0_20px_#4371AC]" />
                             <div className="absolute bottom-10 left-8 h-2 w-2 rounded-full bg-[#4371AC]/70" />
-                             <p className="mt-4 text-xs uppercase tracking-[0.25em] font-bold ml-4 text-[#AAB7C9]">
-                                Creativity Meets Technology
+                    
+                            <p className="mt-4 text-xs uppercase tracking-[0.25em] font-bold ml-4 text-[#AAB7C9]">
+                                Crafting Websites with precision and passion 
                             </p>
                         </div>
                     </AnimatedText>
@@ -53,7 +48,7 @@ export default function About() {
                             </p>
 
                             <p className="mt-5 text-base leading-8 text-[#AAB7C9]">
-                                My journey in web development has allowed me to work with technologies such as HTML, CSS, JavaScript, React and Next.js. I'm continually expanding my knowledge and improving my ability to build reliable, accessible, and scalable web experiences.
+                                My journey in web development has been one of continuous learning, growth, challenges, and discovery. From taking my first steps as a beginner to building real-world projects for clients, every experience has taught me something valuable and strengthened my passion for creating meaningful digital solutions.
                             </p>
 
                             <p className="mt-5 text-base leading-8 text-[#AAB7C9]">
