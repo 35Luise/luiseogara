@@ -107,7 +107,7 @@ export default function ContactForm() {
                     type="text"
                     value={formData.subject}
                     onChange={handleChange}
-                    placeholder="What is your project about?"
+                    placeholder="What type of website are you looking for?"
                     className={inputStyles}
                     required
                 />
@@ -124,7 +124,7 @@ export default function ContactForm() {
                     rows="5"
                     value={formData.message}
                     onChange={handleChange}
-                    placeholder="Tell us about your project..."
+                    placeholder="Tell us more about your project..."
                     className={`${inputStyles} resize-none`}
                     required
                 />

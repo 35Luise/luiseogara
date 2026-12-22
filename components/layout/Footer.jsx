@@ -5,7 +5,6 @@ const footerLinks = [
     { name: 'Home', href: '#home' },
     { name: 'About', href: '#about' },
     { name: 'Experience', href: '#experience' },
-    { name: 'Skills', href: '#skills' },
     { name: 'Services', href: '#services' },
     { name: 'Why Choose Us', href: '#why-choose-us' },
     { name: 'Projects', href: '#projects' },
