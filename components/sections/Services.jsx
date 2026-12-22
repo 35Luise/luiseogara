@@ -19,7 +19,7 @@ const services = [
             'Business websites',
             'Corporate websites',
             'E-commerce stores',
-            'Custom solutions'
+            'Custom solutions, e.t.c',
         ],
     },
     {
@@ -29,7 +29,7 @@ const services = [
         description: 'Reliable website maintenance to keep your websites updated, functional, secure, and running smoothly.',
         features: [
             'Content updates',
-            'Bug fixes',
+            'Problem Resolutions',
             'Performance improvements',
             'Website Revamps',
         ],
@@ -38,10 +38,10 @@ const services = [
         icon: FaSearch,
         number: '03',
         title: 'Search Engine Optimization',
-        description: 'Improve your website\'s visibility in search engines and make it easier for potential customers to discover your business.',
+        description: 'Improve your website\'s visibility in search engines(Google, Chrome, Microsoft Edge, Firefox, e.t.c) and make it easier for potential customers to discover your business.',
         features: [
-            'On-page SEO',
-            'Technical SEO basics',
+            'On-page SEO(Optimising website content to help customers find you)',
+            'Technical SEO basics(Involves improving how your website works behind the scenes)',
             'Search visibility improvements'
         ],
     },
@@ -51,9 +51,9 @@ const services = [
         title: 'Hosting & Domain Setup',
         description: 'Get your website online with domain registration assistance, hosting configuration, and deployment support.',
         features: [
-            'Domain setup',
-            'Hosting configuration',
-            'Website deployment',
+            'Domain setup(Connecting your website to a professional web address)',
+            'Hosting configuration(Making your website accessible to visitors online)',
+            'Website deployment(Making your website live)',
         ],
     },
     {
@@ -62,9 +62,11 @@ const services = [
         title: 'API & Third-Party Integrations',
         description: 'Connect your website with external services and tools to introduce useful features and improve business workflows.',
         features: [
-            'Payment integrations',
+            'Payment integrations(Mpesa, Bank card, PayPal, e.t.c)',
             'Contact and email services',
-            'External API connections',
+            'SMS Services(Integrating SMS providers to send notifications and verification codes)',
+            'AI Integration(Connecting websites to AI services for chatbots and automated assistance)',
+            'Shipping, Bookings, Currency Exchange, e.t.c'
         ],
     },
 ];
