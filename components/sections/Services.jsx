@@ -62,7 +62,7 @@ const services = [
         title: 'API & Third-Party Integrations',
         description: 'Connect your website with external services and tools to introduce useful features and improve business workflows.',
         features: [
-            'Payment integrations(Mpesa, Bank card, PayPal, e.t.c)',
+            'Payment integrations(Mpesa, Bank card, PesaPal, e.t.c)',
             'Contact and email services',
             'SMS Services(Integrating SMS providers to send notifications and verification codes)',
             'AI Integration(Connecting websites to AI services for chatbots and automated assistance)',
